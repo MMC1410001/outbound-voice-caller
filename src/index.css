@@ -1,0 +1,124 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Acmevoice Design System - Clean, Modern, Professional */
+
+@layer base {
+  :root {
+    /* Core brand colors - Dark charcoal from Acmevoice logo */
+    --background: 0 0% 100%;
+    --foreground: 195 18% 18%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 195 18% 18%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 195 18% 18%;
+
+    /* Primary - Acmevoice charcoal */
+    --primary: 195 18% 18%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary - Light gray for panels */
+    --secondary: 210 20% 97%;
+    --secondary-foreground: 195 18% 18%;
+
+    /* Muted - Subtle grays */
+    --muted: 210 20% 96%;
+    --muted-foreground: 215 14% 50%;
+
+    /* Accent - Soft highlight */
+    --accent: 210 20% 94%;
+    --accent-foreground: 195 18% 18%;
+
+    /* Destructive */
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Success */
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+
+    /* Warning */
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    /* Info */
+    --info: 199 89% 48%;
+    --info-foreground: 0 0% 100%;
+
+    /* Borders and inputs */
+    --border: 214 20% 90%;
+    --input: 214 20% 90%;
+    --ring: 195 18% 18%;
+
+    --radius: 0.75rem;
+
+    /* Sidebar */
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 195 18% 18%;
+    --sidebar-primary: 195 18% 18%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 210 20% 94%;
+    --sidebar-accent-foreground: 195 18% 18%;
+    --sidebar-border: 214 20% 90%;
+    --sidebar-ring: 195 18% 18%;
+  }
+
+  .dark {
+    --background: 195 18% 10%;
+    --foreground: 210 20% 95%;
+
+    --card: 195 15% 14%;
+    --card-foreground: 210 20% 95%;
+
+    --popover: 195 15% 14%;
+    --popover-foreground: 210 20% 95%;
+
+    --primary: 210 20% 95%;
+    --primary-foreground: 195 18% 10%;
+
+    --secondary: 195 15% 18%;
+    --secondary-foreground: 210 20% 95%;
+
+    --muted: 195 15% 20%;
+    --muted-foreground: 215 14% 60%;
+
+    --accent: 195 15% 22%;
+    --accent-foreground: 210 20% 95%;
+
+    --destructive: 0 62.8% 40%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 195 15% 22%;
+    --input: 195 15% 22%;
+    --ring: 210 20% 80%;
+
+    --sidebar-background: 195 15% 12%;
+    --sidebar-foreground: 210 20% 95%;
+    --sidebar-primary: 210 20% 95%;
+    --sidebar-primary-foreground: 195 18% 10%;
+    --sidebar-accent: 195 15% 18%;
+    --sidebar-accent-foreground: 210 20% 95%;
+    --sidebar-border: 195 15% 22%;
+    --sidebar-ring: 210 20% 80%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
